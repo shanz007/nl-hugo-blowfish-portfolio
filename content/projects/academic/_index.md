@@ -15,8 +15,8 @@ showHero: false
 **Timeline:** May 2026 – Ongoing  
 **Type:** Research Project / Progressive Web App  
 **Status:** Pilot study / data collection in progress  
-**Main App:** [WorkSpaceLens](https://tinyurl.com/y89w8637)  
-**Admin Portal:** [WorkSpaceLens-Admin](https://tinyurl.com/mumu3ey2)
+**Main App:** [WorkSpaceLens](https://workspacelens.netlify.app/)
+**Admin Portal:** [WorkSpaceLens-Admin]( https://workspacelens.netlify.app/admin)
 {{< /alert >}}
 
 - Researched, Designed and developed a mobile-first Progressive Web Application (PWA) implementing the **pOKW2 photo analysis model** for collecting self-reported gaze-direction photographs from outdoor and semi-outdoor knowledge work environments.
