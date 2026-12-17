@@ -40,8 +40,8 @@ summary: "My professional background in data engineering and HCI research"
 <div class="tech-stack">
 <strong>🛠️ Technology Stack:</strong><br>
 <strong>Frontend:</strong> React 19, TypeScript, Vite<br>
-<strong>Backend:</strong> Supabase (Edge Functions, Postgres, Auth)<br>
-<strong>APIs & Libraries:</strong> OpenRouter (LLM vision pipeline), RESTful APIs<br>
+<strong>Backend:</strong>Python, Supabase (Edge Functions, Postgres, Auth)<br>
+<strong>APIs & Libraries:</strong>Claude, OpenRouter (LLM vision pipeline), MCP Integrations, RESTful APIs<br>
 <strong>DevOps & Infrastructure:</strong> Netlify, GitHub Actions<br>
 </div>
 
@@ -59,6 +59,7 @@ summary: "My professional background in data engineering and HCI research"
   <li>Developed responsive, user-friendly frontend interfaces with Vue.js and Restful APIs in Node.js
   </li>
   <li>Collected both UEQ-L assessments and qualitative feedback to analyze the system's effectiveness in balancing engagement with healthy usage limits  </li>
+
 </ul>
 
 {{< /timelineItem >}}
@@ -71,7 +72,7 @@ summary: "My professional background in data engineering and HCI research"
 <div class="tech-stack">
 <strong>🛠️ Technology Stack:</strong><br>
 <strong>Frontend:</strong>Vue.js, HTML5, CSS3<br>
-<strong>Backend:</strong> Node.js<br>
+<strong>Backend:</strong> Node.js, Python<br>
 <strong>APIs & Libraries:</strong> RESTful APIs, Jest<br>
 <strong>Databases:</strong> SQLite, MongoDB<br>
 <strong>DevOps & Infrastructure:</strong> GCP, Nginx, Docker, Jenkins, Sonarqube<br>
@@ -91,6 +92,8 @@ an LLM-powered browser plugin that adapts interfaces while preserving core funct
    <li>Demonstrated the digital wellbeing tool in International Confernece - Mindtrek 2025, and also published the user study findings.
   </li>
    <li>Led the project team through all the phases, from planning to delivery while reviwing and getting support from supervisors.  </li>
+  <li>Evaluated RAG pipelines with many use cases: LangChain, LangGraph, Azure OpenAI, Ollama, ChromaDB, FAISS. 
+ </li>
 </ul>
 
 {{< /timelineItem >}}
@@ -103,7 +106,7 @@ an LLM-powered browser plugin that adapts interfaces while preserving core funct
 <div class="tech-stack">
 <strong>🛠️ Technology Stack:</strong><br>
 <strong>Frontend:</strong>React, Chrome Extensions API(V3)<br>
-<strong>APIs & Libraries:</strong> Jest, React Testing Library, OpenAI API (LLM integration)<br>
+<strong>Backend, APIs & Libraries:</strong>Python, Jest, React Testing Library, OpenAI API (LLM integration)<br>
 </div>
 
 {{< /timelineItem >}} 
@@ -125,7 +128,7 @@ an LLM-powered browser plugin that adapts interfaces while preserving core funct
 
 {{< /timelineItem >}}
 {{< timelineItem
-    footer="OX Consultancy Pvt Ltd"
+    footer="Consulting/Contractual - OX Consultancy Pvt Ltd"
     badge=""
     subheader=""
 >}}
